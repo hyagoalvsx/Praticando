@@ -1,0 +1,14 @@
+C:\Users\wesll\OneDrive\Documentos\tetse\tetse\bin\Debug\net8.0\tetse.exe
+C:\Users\wesll\OneDrive\Documentos\tetse\tetse\bin\Debug\net8.0\tetse.deps.json
+C:\Users\wesll\OneDrive\Documentos\tetse\tetse\bin\Debug\net8.0\tetse.runtimeconfig.json
+C:\Users\wesll\OneDrive\Documentos\tetse\tetse\bin\Debug\net8.0\tetse.dll
+C:\Users\wesll\OneDrive\Documentos\tetse\tetse\bin\Debug\net8.0\tetse.pdb
+C:\Users\wesll\OneDrive\Documentos\tetse\tetse\obj\Debug\net8.0\tetse.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\wesll\OneDrive\Documentos\tetse\tetse\obj\Debug\net8.0\tetse.AssemblyInfoInputs.cache
+C:\Users\wesll\OneDrive\Documentos\tetse\tetse\obj\Debug\net8.0\tetse.AssemblyInfo.cs
+C:\Users\wesll\OneDrive\Documentos\tetse\tetse\obj\Debug\net8.0\tetse.csproj.CoreCompileInputs.cache
+C:\Users\wesll\OneDrive\Documentos\tetse\tetse\obj\Debug\net8.0\tetse.dll
+C:\Users\wesll\OneDrive\Documentos\tetse\tetse\obj\Debug\net8.0\refint\tetse.dll
+C:\Users\wesll\OneDrive\Documentos\tetse\tetse\obj\Debug\net8.0\tetse.pdb
+C:\Users\wesll\OneDrive\Documentos\tetse\tetse\obj\Debug\net8.0\tetse.genruntimeconfig.cache
+C:\Users\wesll\OneDrive\Documentos\tetse\tetse\obj\Debug\net8.0\ref\tetse.dll

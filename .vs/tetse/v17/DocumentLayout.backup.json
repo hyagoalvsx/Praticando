@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\wesll\\OneDrive\\Documentos\\tetse\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B3713120-50E9-4A5E-8CD8-C9626BF8E179}|tetse\\tetse.csproj|c:\\users\\wesll\\onedrive\\documentos\\tetse\\tetse\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3713120-50E9-4A5E-8CD8-C9626BF8E179}|tetse\\tetse.csproj|solutionrelative:tetse\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3713120-50E9-4A5E-8CD8-C9626BF8E179}|tetse\\tetse.csproj|c:\\users\\wesll\\onedrive\\documentos\\tetse\\tetse\\banco.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3713120-50E9-4A5E-8CD8-C9626BF8E179}|tetse\\tetse.csproj|solutionrelative:tetse\\banco.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3713120-50E9-4A5E-8CD8-C9626BF8E179}|tetse\\tetse.csproj|c:\\users\\wesll\\onedrive\\documentos\\tetse\\tetse\\aluno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3713120-50E9-4A5E-8CD8-C9626BF8E179}|tetse\\tetse.csproj|solutionrelative:tetse\\aluno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Banco.cs",
+              "DocumentMoniker": "C:\\Users\\wesll\\OneDrive\\Documentos\\tetse\\tetse\\Banco.cs",
+              "RelativeDocumentMoniker": "tetse\\Banco.cs",
+              "ToolTip": "C:\\Users\\wesll\\OneDrive\\Documentos\\tetse\\tetse\\Banco.cs",
+              "RelativeToolTip": "tetse\\Banco.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T20:03:33.339Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Aluno.cs",
+              "DocumentMoniker": "C:\\Users\\wesll\\OneDrive\\Documentos\\tetse\\tetse\\Aluno.cs",
+              "RelativeDocumentMoniker": "tetse\\Aluno.cs",
+              "ToolTip": "C:\\Users\\wesll\\OneDrive\\Documentos\\tetse\\tetse\\Aluno.cs",
+              "RelativeToolTip": "tetse\\Aluno.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T19:49:24.472Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\wesll\\OneDrive\\Documentos\\tetse\\tetse\\Program.cs",
+              "RelativeDocumentMoniker": "tetse\\Program.cs",
+              "ToolTip": "C:\\Users\\wesll\\OneDrive\\Documentos\\tetse\\tetse\\Program.cs",
+              "RelativeToolTip": "tetse\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T19:49:09.004Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
